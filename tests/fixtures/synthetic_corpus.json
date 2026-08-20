@@ -1,0 +1,127 @@
+{
+  "fixture_version": 1,
+  "synthetic": true,
+  "notice": "Entirely invented content for offline pipeline development; not Reddit data.",
+  "posts": [
+    {
+      "reddit_id": "synthetic_marketing_001",
+      "subreddit": "marketing",
+      "view": "top:year",
+      "title": "Our dashboard says leads are up but sales says quality collapsed",
+      "body": "On our in-house team, we cannot agree on attribution or even what counts as a qualified lead. Leadership wants weekly ROI while sales updates the CRM inconsistently.",
+      "created_utc": "2026-06-15T14:00:00+00:00",
+      "score": 140,
+      "comment_count": 2,
+      "permalink": "synthetic://marketing/001",
+      "comments": [
+        {"reddit_id": "synthetic_c001", "body": "The sales and marketing handoff is the real problem. Fix lifecycle definitions before buying another attribution tool.", "score": 38},
+        {"reddit_id": "synthetic_c002", "body": "Unpopular opinion: perfect attribution is a distraction. Run holdouts and make fewer, better decisions.", "score": 19}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_digitalmarketing_001",
+      "subreddit": "DigitalMarketing",
+      "view": "new",
+      "title": "Every channel reports a conversion but revenue did not change",
+      "body": "Our in-house team sees paid social, paid search, and email all claim the same sale. The dashboard looks great, but we cannot explain incrementality to leadership.",
+      "created_utc": "2026-07-02T11:00:00+00:00",
+      "score": 31,
+      "comment_count": 2,
+      "permalink": "synthetic://DigitalMarketing/001",
+      "comments": [
+        {"reddit_id": "synthetic_c013", "body": "Platform attribution is designed to describe platform performance, not establish causal business impact.", "score": 35},
+        {"reddit_id": "synthetic_c014", "body": "We started combining clean experiments with CRM outcomes instead of forcing one universal attribution model.", "score": 23}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_ppc_001",
+      "subreddit": "PPC",
+      "view": "new",
+      "title": "Performance Max costs doubled and lead quality fell",
+      "body": "I manage paid search in-house. CPC is up, the campaign is a black box, and half the form fills look like spam. What are people testing instead?",
+      "created_utc": "2026-07-08T16:30:00+00:00",
+      "score": 22,
+      "comment_count": 2,
+      "permalink": "synthetic://PPC/001",
+      "comments": [
+        {"reddit_id": "synthetic_c003", "body": "We shifted budget toward exact-match high-intent terms and imported qualified opportunities from the CRM.", "score": 17},
+        {"reddit_id": "synthetic_c004", "body": "Automation is not the enemy, but giving it poor conversion signals guarantees poor optimization.", "score": 11}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_seo_001",
+      "subreddit": "SEO",
+      "view": "top:year",
+      "title": "Rankings held steady while organic clicks disappeared",
+      "body": "I work in-house. AI Overviews answer the question directly. Traditional reporting makes the site look stable, but traffic and assisted conversions are down.",
+      "created_utc": "2026-05-22T09:15:00+00:00",
+      "score": 310,
+      "comment_count": 2,
+      "permalink": "synthetic://SEO/001",
+      "comments": [
+        {"reddit_id": "synthetic_c005", "body": "SEO is not dead, but ranking is no longer the same thing as earning attention or being cited by AI.", "score": 91},
+        {"reddit_id": "synthetic_c006", "body": "I am testing original datasets and tools that give people a reason to visit instead of consuming the answer in the SERP.", "score": 53}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_social_001",
+      "subreddit": "socialmedia",
+      "view": "new",
+      "title": "Organic reach vanished but management wants daily posts",
+      "body": "Our in-house social team is overwhelmed making platform-specific content. Followers and impressions rise but qualified traffic does not.",
+      "created_utc": "2026-08-01T12:00:00+00:00",
+      "score": 18,
+      "comment_count": 2,
+      "permalink": "synthetic://socialmedia/001",
+      "comments": [
+        {"reddit_id": "synthetic_c007", "body": "A smaller content series with a recognizable point of view worked better than chasing every trend.", "score": 26},
+        {"reddit_id": "synthetic_c008", "body": "Stop reporting reach alone. Ask which conversations produce newsletter signups or sales calls.", "score": 20}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_advertising_001",
+      "subreddit": "advertising",
+      "view": "top:year",
+      "title": "Clients want more creative versions without making a strategic choice",
+      "body": "At our agency, we can produce endless assets with AI, but the client brief keeps changing and every stakeholder wants a different message.",
+      "created_utc": "2026-03-18T15:45:00+00:00",
+      "score": 188,
+      "comment_count": 2,
+      "permalink": "synthetic://advertising/001",
+      "comments": [
+        {"reddit_id": "synthetic_c015", "body": "Faster production does not fix a confused brief. It just generates inconsistent messaging at greater speed.", "score": 64},
+        {"reddit_id": "synthetic_c016", "body": "The client is not always the problem; agencies also hide weak strategy behind deliverable volume and polished reporting.", "score": 41}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_smallbusiness_001",
+      "subreddit": "smallbusiness",
+      "view": "top:year",
+      "title": "I cannot afford an agency and every marketing tool wants another subscription",
+      "body": "I run the business and marketing myself. I need customers this quarter, but the tool stack costs more every month and advice is contradictory.",
+      "created_utc": "2026-04-10T18:00:00+00:00",
+      "score": 205,
+      "comment_count": 2,
+      "permalink": "synthetic://smallbusiness/001",
+      "comments": [
+        {"reddit_id": "synthetic_c009", "body": "Pick one acquisition channel you can sustain and instrument it before adding more subscriptions.", "score": 72},
+        {"reddit_id": "synthetic_c010", "body": "Agency retainers are not automatically wasteful, but vague scope and unclear reporting are warning signs.", "score": 31}
+      ]
+    },
+    {
+      "reddit_id": "synthetic_entrepreneur_001",
+      "subreddit": "Entrepreneur",
+      "view": "new",
+      "title": "AI helped us publish five times faster and nobody cared",
+      "body": "As a founder, the workflow saved hours, but the content sounded generic and distribution was still missing. Volume did not create demand.",
+      "created_utc": "2026-07-27T20:00:00+00:00",
+      "score": 47,
+      "comment_count": 2,
+      "permalink": "synthetic://Entrepreneur/001",
+      "comments": [
+        {"reddit_id": "synthetic_c011", "body": "AI is useful for research and drafts, but it cannot invent a differentiated position for the company.", "score": 44},
+        {"reddit_id": "synthetic_c012", "body": "I am excited about automation when it removes admin work rather than multiplying mediocre content.", "score": 29}
+      ]
+    }
+  ]
+}
